@@ -5,7 +5,7 @@ const router=express.Router();
 
 router.get("/mobil", MobilController.getAll);
 router.get("/mobil/:id", MobilController.getOne);
-router.post('/mobil-create',MobilController.create);
+router.post('/mobil-tambahdata',MobilController.create);
 router.put('/mobil-update/:id', MobilController.update);
 router.delete('/mobil-delete/:id', MobilController.delete);
 
